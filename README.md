@@ -17,14 +17,6 @@ K-HAIL은 국어학, 인공지능 및 디지털 인문학을 융합하여 역사
 
 기존 UTagger-훈민정음 TCM과 15~16세기 형태소 분석 말뭉치를 기반으로 지능형 형태소 분석 기술을 고도화하고, 중세·근대국어 전반으로 분석 범위를 확장합니다. 이를 통해 연구자와 일반 이용자가 역사 한국어 자료를 손쉽게 검색·분석·활용할 수 있는 연구 환경을 구축하고자 합니다.
 
-## 관련 웹사이트 (Websites)
-
-| 구분 | 링크 | 소개 |
-| --- | --- | --- |
-| 공식 홈페이지 | [K-HAIL Official Website](https://cms.kmu.ac.kr/khail/index.do) | 연구 프로젝트 공식 홈페이지 |
-| 데모 사이트 | [K-HAIL Corpus Demo](https://k-hail.github.io/corpus/) | 역사 한국어 말뭉치 검색 데모 |
-| 연구기관 | [계명대학교 한국학연구원](https://cms.kmu.ac.kr/sites/actakoreana/index.do) | 연구 수행 기관 |
-
 ## 연구 개요 (Research Overview)
 
 | 구분 | 내용 |
