@@ -66,7 +66,7 @@ K-HAIL은 국어학, 인공지능 및 디지털 인문학을 융합하여 역사
 
 ---
 
-## 문의 및 연구 협력 (Contact & Collaboration)
+### 문의 및 연구 협력 (Contact & Collaboration)
 
 K-HAIL은 역사 한국어, 자연어처리, 인공지능 및 디지털 인문학 분야의 학제 간 연구 협력과 학술 교류를 지향합니다.
 
