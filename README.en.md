@@ -9,8 +9,6 @@ Intelligent Historical Korean Language Analysis Platform
 
 > Building, analyzing, and utilizing historical language resources through the integration of Korean historical linguistics and artificial intelligence.
 
-**[Official Website](https://cms.kmu.ac.kr/khail/index.do) · [Corpus Search Demo](https://k-hail.github.io/corpus/) · [Academia Koreana, Keimyung University](https://cms.kmu.ac.kr/sites/actakoreana/index.do)**
-
 ---
 
 ## About
