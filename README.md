@@ -13,8 +13,6 @@
 
 K-HAIL은 국어학, 인공지능 및 디지털 인문학을 융합하여 역사 한국어 문헌을 체계적인 디지털 언어 자원으로 구축하고, 한국어의 통시적 변화와 문법 지식구조를 탐구하는 연구 플랫폼입니다.
 
-본 프로젝트는 계명대학교 한국학연구원의 **K-HSSRT (Korean Studies-Humanities and Social Sciences Research Team)**에서 추진합니다. K-HSSRT는 연구팀의 행정적 약칭이며, K-HAIL은 연구 플랫폼과 웹 서비스의 브랜드입니다.
-
 기존 UTagger-훈민정음 TCM과 15~16세기 형태소 분석 말뭉치를 기반으로 지능형 형태소 분석 기술을 고도화하고, 중세·근대국어 전반으로 분석 범위를 확장합니다. 이를 통해 연구자와 일반 이용자가 역사 한국어 자료를 손쉽게 검색·분석·활용할 수 있는 연구 환경을 구축하고자 합니다.
 
 ## 연구 개요 (Research Overview)
@@ -25,8 +23,6 @@ K-HAIL은 국어학, 인공지능 및 디지털 인문학을 융합하여 역사
 | 영문 과제명 | Building an Intelligent Digital Humanities Platform for Historical Data Analysis and a Study of Big Data-Driven Diachronic Grammatical Knowledge Structures |
 | 연구팀 | K-HSSRT (Korean Studies-Humanities and Social Sciences Research Team) |
 | 플랫폼 브랜드 | K-HAIL (Korean Historical AI and Language) |
-| 연구기관 | 계명대학교 한국학연구원 (Academia Koreana, Keimyung University) |
-| 연구책임자 | 장요한 |
 | 연구기간 | 2026.09.01. – 2032.08.31. |
 | 연구분야 | 국어학 · 디지털 인문학 · AI 데이터 사이언스 |
 
