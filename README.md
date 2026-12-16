@@ -19,10 +19,10 @@ K-HAIL은 국어학, 인공지능 및 디지털 인문학을 융합하여 역사
 
 | 구분 | 내용 |
 | --- | --- |
-| 과제명 | 디지털 휴머니티즈 기반 역사자료 지능형 분석 플랫폼 구축과 빅데이터 중심의 통시 문법 지식구조 연구 |
-| 영문명 | Building an Intelligent Digital Humanities Platform for Historical Data Analysis and a Study of Big Data-Driven Diachronic Grammatical Knowledge Structures |
-| 연구팀 | K-HSSRT (Korean Studies-Humanities and Social Sciences Research Team) |
-| 연구기간 | 2026.09.01. – 2032.08.31. |
+| 연구과제명 | 디지털 휴머니티즈 기반 역사자료 지능형 분석 플랫폼 구축과 빅데이터 중심의 통시 문법 지식구조 연구 |
+| 영문과제명 | Building an Intelligent Digital Humanities Platform for Historical Data Analysis and a Study of Big Data-Driven Diachronic Grammatical Knowledge Structures |
+| 연구팀  | K-HSSRT (Korean Studies-Humanities and Social Sciences Research Team) |
+| 연구기간  | 2026.09.01. – 2032.08.31. |
 
 ## 핵심 연구 목표 (Research Objectives)
 
