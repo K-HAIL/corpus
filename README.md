@@ -3,4 +3,4 @@
 https://cms.kmu.ac.kr/khail/index.do
 
 ## Korean Historical AI and Language Demo
-https://ACADEMIA-KOREANA.github.io/corpus/
+https://k-hail.github.io/corpus/
