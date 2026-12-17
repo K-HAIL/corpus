@@ -9,8 +9,7 @@
 
 > 국어사와 인공지능의 융합을 통한 역사 언어 자원의 구축, 분석 및 활용
 
-**[공식 홈페이지](https://cms.kmu.ac.kr/khail/index.do) · [말뭉치 검색 데모]() · [회의록]() · [학회 및 콜로키움]() · [성과]()**
-<!-- · [말뭉치 검색 데모](https://k-hail.github.io/corpus/) -->
+**[공식 홈페이지](https://cms.kmu.ac.kr/khail/index.do) · [말뭉치 검색 데모](https://k-hail.github.io/corpus/) · [회의록]() · [학회 및 콜로키움]() · [성과]()**
 
 ---
 
